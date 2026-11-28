@@ -28,18 +28,9 @@ fields:
   updated: '2026-11-18T18:27:40Z'
 review:
   score: 10.0
-  reviewed_by:
-    provider: cloudflare-llama-3-3-70b
-    model: openai/@cf/meta/llama-3.3-70b-instruct-fp8-fast
-  prompt_versions:
-    writer: 2.2.0
-    critic: 1.1.0
 generated_by:
   job: news-digest
   run_id: 5
-  provider: gemini-flash-lite
-  model: gemini/gemini-3.5-flash-lite
-  prompt_version: 2.2.0
 tags:
 - agents
 - evaluation

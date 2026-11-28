@@ -30,18 +30,9 @@ quotes:
 - We progressively distill a bidirectional action-conditioned teacher into a causal student through teacher forcing and ODE distillation, and introduce LongForcing to align long student self-rollouts with an extended-horizon teacher, mitigating accumulated distribution shift and autoregressive drift.
 review:
   score: 10.0
-  reviewed_by:
-    provider: cloudflare-llama-3-3-70b
-    model: openai/@cf/meta/llama-3.3-70b-instruct-fp8-fast
-  prompt_versions:
-    writer: 2.0.0
-    critic: 1.2.0
 generated_by:
   job: research-curation
   run_id: 30
-  provider: gemini-flash-lite
-  model: gemini/gemini-3.5-flash-lite
-  prompt_version: 2.0.0
 activity:
   papers_recent: 500
   papers_previous: 502
