@@ -19,14 +19,9 @@ fields:                           # what the tool read; this is the huggingface-
   comments: 0
 review:                           # only on a paper a model wrote
   score: 10.0                     # the Critic's score, 0 to 10
-  reviewed_by: { provider: "<provider>", model: "<model>" }
-  prompt_versions: { writer: "<version>", critic: "<version>" }
 generated_by:
   job: papers-sync
   run_id: 1
-  provider: "<provider>"          # provider, model and prompt_version are all left out when code wrote the record
-  model: "<model>"
-  prompt_version: "<version>"
 tags: []
 updated: <YYYY-MM-DD>
 sources:

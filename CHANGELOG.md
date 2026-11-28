@@ -27,6 +27,14 @@ moved, renamed or deleted: no value was added, and `updated` did not move.
   the whole text; from `2.0.0` there is one span per sentence.
 - **Changed** `review` and `generated_by` to shared definitions in `_shared.schema.json`, with
   every property declared. On a `research-direction` they come with `quotes`, all three or none.
+- **Removed** the model, provider and prompt-version fields. `review` is `score` only, and
+  `generated_by` is `job` and `run_id` only, on every record: `review.reviewed_by`,
+  `review.prompt_versions`, `generated_by.provider`, `generated_by.model` and
+  `generated_by.prompt_version` are gone, and so are the `generated_by_code` and
+  `generated_by_model` definitions. Breaking: a record that still holds one of them is refused.
+  The 11 `research-direction` records and 33 `feed-item` records a model wrote lost the five
+  fields; no other value changed. The `quotes` description no longer depends on a writer version:
+  one span per sentence, and a single span for the whole text on a record kept from before.
 - **Changed** `feed-item.fields` from an open object to one shape per `source_tool` (`arxiv`,
   `huggingface-papers`). The shared part of the type is `feed_item` in `_shared.schema.json`,
   identical in `atlas-news-content`.

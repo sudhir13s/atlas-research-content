@@ -42,8 +42,8 @@ see `schema/<type>.schema.json`.
 - **No unknown fields** on any type, at the top level or inside a block of fixed shape.
 - **A value that is not known is absent.** No empty text, zero or placeholder stands in for it.
 - `review` and `generated_by` are defined once, in `schema/_shared.schema.json`, for every type
-  that carries them. `generated_by` names the job and run; it adds `provider`, `model` and
-  `prompt_version` (all three) exactly when a model wrote text in the record.
+  that carries them. `review` holds the Critic's `score`; `generated_by` names the job and run
+  that wrote the record.
 
 ## Body sections
 
@@ -97,8 +97,8 @@ see `schema/<type>.schema.json`.
     lists those papers in `sources` and carries `quotes`, `review` and `generated_by`, all three
     or none. A hand-written record has none of them.
     - `quotes` is a list of abstract spans: one per sentence of the text, in sentence order,
-      when `review.prompt_versions.writer` is `2.0.0` or later; one span for the whole text
-      before that.
+      each sentence checked against its own span. A record kept from before every sentence
+      carried its own span holds one span for the whole text.
   - `search_query` is words joined with `+`; a phrase goes inside double quotes
     (`"mixture+of+experts"`, `agent+"tool+use"`). A paper must contain every word and phrase. The
     same query opens the arXiv search and is counted through the arXiv API, so it holds no field
@@ -133,11 +133,9 @@ see `schema/<type>.schema.json`.
     - `huggingface-papers`: `arxiv_id`, `authors`, `upvotes`, `comments`.
   - `authors` in `fields` is a list, one entry per author. A `paper` record's `authors` is one
     line of text; the two are not the same shape.
-  - A paper copied by code has a `generated_by` that names the job and run only. It has no
-    `relevance` (no one scored it), no `quote`, no `review` and no `Why It Matters`; `tags` is
-    empty and the `Summary` is the abstract as the source gives it.
-  - A paper a model wrote names `provider`, `model` and `prompt_version` in `generated_by` and
-    carries `relevance`, `quote`, `review` and both sections.
+  - A paper copied by code has no `relevance` (no one scored it), no `quote`, no `review` and no
+    `Why It Matters`; `tags` is empty and the `Summary` is the abstract as the source gives it.
+  - A paper a model wrote carries `relevance`, `quote`, `review` and both sections.
 
 ## Sourcing
 

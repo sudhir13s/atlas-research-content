@@ -30,18 +30,9 @@ quotes:
 - We address this issue with FlowWAM, a dual-stream diffusion framework that adopts optical flow as a unified, video-native action representation.
 review:
   score: 7.5
-  reviewed_by:
-    provider: cloudflare-llama-3-3-70b
-    model: openai/@cf/meta/llama-3.3-70b-instruct-fp8-fast
-  prompt_versions:
-    writer: 2.0.0
-    critic: 1.2.0
 generated_by:
   job: research-curation
   run_id: 30
-  provider: gemini-flash-lite
-  model: gemini/gemini-3.5-flash-lite
-  prompt_version: 2.0.0
 activity:
   papers_recent: 1064
   papers_previous: 1019

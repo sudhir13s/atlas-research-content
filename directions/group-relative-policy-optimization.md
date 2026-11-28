@@ -27,18 +27,9 @@ quotes:
 - group-wise sampling in the widely-used GRPO framework does not naturally fit asynchronous agentic training.
 review:
   score: 10.0
-  reviewed_by:
-    provider: cloudflare-llama-3-3-70b
-    model: openai/@cf/meta/llama-3.3-70b-instruct-fp8-fast
-  prompt_versions:
-    writer: 1.0.0
-    critic: 1.2.0
 generated_by:
   job: research-curation
   run_id: 28
-  provider: gemini-flash-lite
-  model: gemini/gemini-3.5-flash-lite
-  prompt_version: 1.0.0
 activity:
   papers_recent: 223
   papers_previous: 199
