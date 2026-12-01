@@ -2,7 +2,7 @@
 id: research-direction/distribution-shift
 type: research-direction
 slug: distribution-shift
-schema_version: 3.0
+schema_version: 4.0
 title: Distribution Shift
 search_query: '"distribution+shift"'
 order: 25
@@ -23,16 +23,18 @@ selection:
   leave_after_runs: 2
   runs_below: 0
   observed_at: '2026-11-23'
-quotes:
-- Beyond capability profiling, EBench analyzes the generalization ability from 4 representative perspectives, identifying the impact of different distribution shift factors.
-- In this work, we revisit the role of future representations in WAMs and show that inference-time future conditioning is critical for generalization under distribution shifts.
-- 'We show that multi-turn OPD introduces a prefix trap: making histories more student-on-policy improves relevance to the student, but can query the teacher on histories where its target is unreliable. This creates a two-sided distribution shift between student occupancy and teacher reliability.'
-- We progressively distill a bidirectional action-conditioned teacher into a causal student through teacher forcing and ODE distillation, and introduce LongForcing to align long student self-rollouts with an extended-horizon teacher, mitigating accumulated distribution shift and autoregressive drift.
-review:
-  score: 10.0
-generated_by:
-  job: research-curation
-  run_id: 30
+provenance:
+  generated_by:
+    job: research-curation
+    run_id: 30
+  review:
+    score: 10.0
+  quotes:
+    why_it_matters:
+    - Beyond capability profiling, EBench analyzes the generalization ability from 4 representative perspectives, identifying the impact of different distribution shift factors.
+    - In this work, we revisit the role of future representations in WAMs and show that inference-time future conditioning is critical for generalization under distribution shifts.
+    - 'We show that multi-turn OPD introduces a prefix trap: making histories more student-on-policy improves relevance to the student, but can query the teacher on histories where its target is unreliable. This creates a two-sided distribution shift between student occupancy and teacher reliability.'
+    - We progressively distill a bidirectional action-conditioned teacher into a causal student through teacher forcing and ODE distillation, and introduce LongForcing to align long student self-rollouts with an extended-horizon teacher, mitigating accumulated distribution shift and autoregressive drift.
 activity:
   papers_recent: 500
   papers_previous: 502

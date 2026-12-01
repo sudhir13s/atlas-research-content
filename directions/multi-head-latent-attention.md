@@ -2,7 +2,7 @@
 id: research-direction/multi-head-latent-attention
 type: research-direction
 slug: multi-head-latent-attention
-schema_version: 3.0
+schema_version: 4.0
 title: Multi-Head Latent Attention
 search_query: '"multi-head+latent+attention"'
 order: 2

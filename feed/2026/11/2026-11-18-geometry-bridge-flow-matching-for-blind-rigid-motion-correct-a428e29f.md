@@ -2,7 +2,7 @@
 id: feed-item/2026-11-18-geometry-bridge-flow-matching-for-blind-rigid-motion-correct-a428e29f
 type: feed-item
 slug: 2026-11-18-geometry-bridge-flow-matching-for-blind-rigid-motion-correct-a428e29f
-schema_version: 2.0
+schema_version: 3.0
 title: Geometry-bridge flow matching for blind rigid-motion correction in head cone-beam CT
 kind: paper
 url: https://arxiv.org/abs/2611.23788
@@ -10,7 +10,6 @@ source: arXiv
 source_tool: arxiv
 published_at: '2026-11-18T03:51:56+00:00'
 relevance: 6
-quote: We present a 3D flow-matching prior approach that learns the image changes induced by motion.
 credit: Metadata from the arXiv API; thank you to arXiv for use of its open access interoperability.
 fields:
   arxiv_id: '2611.23788'
@@ -25,11 +24,15 @@ fields:
   primary_category: physics.med-ph
   pdf_url: https://arxiv.org/pdf/2611.23788v1
   updated: '2026-11-18T03:51:56Z'
-review:
-  score: 10.0
-generated_by:
-  job: news-digest
-  run_id: 4
+provenance:
+  generated_by:
+    job: news-digest
+    run_id: 4
+  review:
+    score: 10.0
+  quotes:
+    summary:
+    - We present a 3D flow-matching prior approach that learns the image changes induced by motion.
 tags:
 - research
 updated: '2026-11-19'

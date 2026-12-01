@@ -2,7 +2,7 @@
 id: research-direction/linear-attention-state-space
 type: research-direction
 slug: linear-attention-state-space
-schema_version: 3.0
+schema_version: 4.0
 title: Linear Attention / State-Space
 search_query: '"linear+attention"'
 order: 3

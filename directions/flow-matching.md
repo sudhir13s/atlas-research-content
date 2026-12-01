@@ -2,7 +2,7 @@
 id: research-direction/flow-matching
 type: research-direction
 slug: flow-matching
-schema_version: 3.0
+schema_version: 4.0
 title: Flow Matching
 search_query: '"flow+matching"'
 order: 22
@@ -23,13 +23,15 @@ selection:
   leave_after_runs: 2
   runs_below: 0
   observed_at: '2026-11-23'
-quotes:
-- In this paper, we introduce VT-WAM, a Visual-Tactile World Action Model that jointly learns future visual prediction, tactile deformation prediction, and action prediction within a unified flow matching framework.
-review:
-  score: 10.0
-generated_by:
-  job: research-curation
-  run_id: 29
+provenance:
+  generated_by:
+    job: research-curation
+    run_id: 29
+  review:
+    score: 10.0
+  quotes:
+    why_it_matters:
+    - In this paper, we introduce VT-WAM, a Visual-Tactile World Action Model that jointly learns future visual prediction, tactile deformation prediction, and action prediction within a unified flow matching framework.
 activity:
   papers_recent: 673
   papers_previous: 454

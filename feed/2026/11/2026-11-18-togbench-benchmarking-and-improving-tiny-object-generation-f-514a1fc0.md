@@ -2,7 +2,7 @@
 id: feed-item/2026-11-18-togbench-benchmarking-and-improving-tiny-object-generation-f-514a1fc0
 type: feed-item
 slug: 2026-11-18-togbench-benchmarking-and-improving-tiny-object-generation-f-514a1fc0
-schema_version: 2.0
+schema_version: 3.0
 title: 'TOGBench: Benchmarking and Improving Tiny-Object Generation Fidelity in Aerial Imagery'
 kind: paper
 url: https://arxiv.org/abs/2611.23840
@@ -10,7 +10,6 @@ source: arXiv
 source_tool: arxiv
 published_at: '2026-11-18T04:45:57+00:00'
 relevance: 7
-quote: To address this gap, we introduce TOGBench, a quantitative, object-level benchmark for evaluating tiny-object generation fidelity in aerial imagery.
 credit: Metadata from the arXiv API; thank you to arXiv for use of its open access interoperability.
 fields:
   arxiv_id: '2611.23840'
@@ -26,11 +25,15 @@ fields:
   pdf_url: https://arxiv.org/pdf/2611.23840v1
   comment: Accepted to WACV 2027 Round 2. 20 pages, 7 figures
   updated: '2026-11-18T04:45:57Z'
-review:
-  score: 10.0
-generated_by:
-  job: news-digest
-  run_id: 4
+provenance:
+  generated_by:
+    job: news-digest
+    run_id: 4
+  review:
+    score: 10.0
+  quotes:
+    summary:
+    - To address this gap, we introduce TOGBench, a quantitative, object-level benchmark for evaluating tiny-object generation fidelity in aerial imagery.
 tags:
 - research
 - evaluation

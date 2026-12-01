@@ -2,7 +2,7 @@
 id: research-direction/synthetic-data
 type: research-direction
 slug: synthetic-data
-schema_version: 3.0
+schema_version: 4.0
 title: Synthetic Data
 search_query: synthetic+data+training+language+model
 order: 15

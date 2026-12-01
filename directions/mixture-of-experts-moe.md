@@ -2,7 +2,7 @@
 id: research-direction/mixture-of-experts-moe
 type: research-direction
 slug: mixture-of-experts-moe
-schema_version: 3.0
+schema_version: 4.0
 title: Mixture of Experts (MoE)
 search_query: '"mixture+of+experts"'
 order: 1

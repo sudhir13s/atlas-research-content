@@ -2,7 +2,7 @@
 id: research-direction/interpretability
 type: research-direction
 slug: interpretability
-schema_version: 3.0
+schema_version: 4.0
 title: Interpretability
 search_query: '"interpretability"'
 order: 26
@@ -23,16 +23,18 @@ selection:
   leave_after_runs: 2
   runs_below: 0
   observed_at: '2026-11-23'
-quotes:
-- Using a new interpretability technique, the Jacobian lens, we identify the representations a model is poised to verbalize at any point in its processing.
-- By transforming image generation from a black-box paradigm into a staged process akin to authentic human creation, GenClaw offers a step toward for highly controllable and interpretable visual generation systems.
-- Furthermore, these black-box mappings lack interpretability, hindering the simultaneous achievement of generality, robustness, and transparency.
-- We show that MDA has improved sample efficiency compared to various baseline methods, and the learned models are good predictors but also provide interpretable abstractions of each domain.
-review:
-  score: 10.0
-generated_by:
-  job: research-curation
-  run_id: 30
+provenance:
+  generated_by:
+    job: research-curation
+    run_id: 30
+  review:
+    score: 10.0
+  quotes:
+    why_it_matters:
+    - Using a new interpretability technique, the Jacobian lens, we identify the representations a model is poised to verbalize at any point in its processing.
+    - By transforming image generation from a black-box paradigm into a staged process akin to authentic human creation, GenClaw offers a step toward for highly controllable and interpretable visual generation systems.
+    - Furthermore, these black-box mappings lack interpretability, hindering the simultaneous achievement of generality, robustness, and transparency.
+    - We show that MDA has improved sample efficiency compared to various baseline methods, and the learned models are good predictors but also provide interpretable abstractions of each domain.
 activity:
   papers_recent: 3583
   papers_previous: 3614

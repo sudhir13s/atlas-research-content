@@ -2,7 +2,7 @@
 id: research-direction/efficient-inference
 type: research-direction
 slug: efficient-inference
-schema_version: 3.0
+schema_version: 4.0
 title: Efficient Inference
 search_query: efficient+inference+quantization+LLM
 order: 12

@@ -2,7 +2,7 @@
 id: research-direction/on-policy-distillation
 type: research-direction
 slug: on-policy-distillation
-schema_version: 3.0
+schema_version: 4.0
 title: On-Policy Distillation
 search_query: '"on-policy+distillation"'
 order: 16
@@ -25,13 +25,15 @@ selection:
   leave_after_runs: 2
   runs_below: 0
   observed_at: '2026-11-23'
-quotes:
-- On-policy distillation (OPD) trains a student on its own rollouts with token-level teacher supervision.
-review:
-  score: 10.0
-generated_by:
-  job: research-curation
-  run_id: 28
+provenance:
+  generated_by:
+    job: research-curation
+    run_id: 28
+  review:
+    score: 10.0
+  quotes:
+    why_it_matters:
+    - On-policy distillation (OPD) trains a student on its own rollouts with token-level teacher supervision.
 activity:
   papers_recent: 396
   papers_previous: 212

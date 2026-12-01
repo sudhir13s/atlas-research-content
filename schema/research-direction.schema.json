@@ -6,7 +6,7 @@
   "allOf": [{ "$ref": "_shared.schema.json#/$defs/base" }],
   "properties": {
     "type": { "const": "research-direction" },
-    "schema_version": { "const": 3.0 },
+    "schema_version": { "const": 4.0 },
     "search_query": {
       "type": "string",
       "minLength": 1,
@@ -20,16 +20,13 @@
     "origin": { "$ref": "#/$defs/origin" },
     "selection": { "$ref": "#/$defs/selection" },
     "activity": { "$ref": "#/$defs/activity" },
-    "quotes": { "type": "array", "minItems": 1, "items": { "type": "string", "minLength": 1 }, "description": "agent-owned: the spans of the source abstracts the model-written text rests on. One span per sentence of the text, in sentence order, each sentence checked against its own span; a record kept from before sentences carried their own span holds one span covering the whole text. Only on a record whose text a model wrote" },
-    "review": { "$ref": "_shared.schema.json#/$defs/review" },
-    "generated_by": { "$ref": "_shared.schema.json#/$defs/generated_by" }
+    "provenance": {
+      "$ref": "_shared.schema.json#/$defs/provenance",
+      "description": "the evidence of the model-written `## Why It Matters`: one span of the source abstracts per sentence, in sentence order, each sentence checked against its own span; a record kept from before sentences carried their own span holds one span covering the whole text",
+      "properties": { "quotes": { "propertyNames": { "enum": ["why_it_matters"] } } }
+    }
   },
   "required": ["search_query", "order"],
-  "dependentRequired": {
-    "quotes": ["review", "generated_by"],
-    "review": ["quotes", "generated_by"],
-    "generated_by": ["quotes", "review"]
-  },
   "$defs": {
     "origin": {
       "type": "object",

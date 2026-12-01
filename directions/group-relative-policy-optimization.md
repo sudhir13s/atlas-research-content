@@ -2,7 +2,7 @@
 id: research-direction/group-relative-policy-optimization
 type: research-direction
 slug: group-relative-policy-optimization
-schema_version: 3.0
+schema_version: 4.0
 title: Group Relative Policy Optimization
 search_query: '"Group+Relative+Policy+Optimization"'
 order: 21
@@ -23,13 +23,15 @@ selection:
   leave_after_runs: 2
   runs_below: 0
   observed_at: '2026-11-23'
-quotes:
-- group-wise sampling in the widely-used GRPO framework does not naturally fit asynchronous agentic training.
-review:
-  score: 10.0
-generated_by:
-  job: research-curation
-  run_id: 28
+provenance:
+  generated_by:
+    job: research-curation
+    run_id: 28
+  review:
+    score: 10.0
+  quotes:
+    why_it_matters:
+    - group-wise sampling in the widely-used GRPO framework does not naturally fit asynchronous agentic training.
 activity:
   papers_recent: 223
   papers_previous: 199

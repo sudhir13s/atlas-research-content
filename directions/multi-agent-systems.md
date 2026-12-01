@@ -2,7 +2,7 @@
 id: research-direction/multi-agent-systems
 type: research-direction
 slug: multi-agent-systems
-schema_version: 3.0
+schema_version: 4.0
 title: Multi-Agent Systems
 search_query: '"multi-agent+systems"'
 order: 20
@@ -23,13 +23,15 @@ selection:
   leave_after_runs: 2
   runs_below: 0
   observed_at: '2026-11-23'
-quotes:
-- We present LeanMarathon, a multi-agent harness for reliable research-level Lean autoformalization.
-review:
-  score: 10.0
-generated_by:
-  job: research-curation
-  run_id: 28
+provenance:
+  generated_by:
+    job: research-curation
+    run_id: 28
+  review:
+    score: 10.0
+  quotes:
+    why_it_matters:
+    - We present LeanMarathon, a multi-agent harness for reliable research-level Lean autoformalization.
 activity:
   papers_recent: 391
   papers_previous: 323

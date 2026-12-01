@@ -2,7 +2,7 @@
 id: research-direction/code-generation
 type: research-direction
 slug: code-generation
-schema_version: 3.0
+schema_version: 4.0
 title: Code Generation
 search_query: '"code+generation"'
 order: 8

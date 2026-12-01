@@ -2,7 +2,7 @@
 id: feed-item/2026-11-17-the-resolution-hypothesis-agent-evolution-s-key-is-identifyi-a0c40b04
 type: feed-item
 slug: 2026-11-17-the-resolution-hypothesis-agent-evolution-s-key-is-identifyi-a0c40b04
-schema_version: 2.0
+schema_version: 3.0
 title: 'The Resolution Hypothesis: Agent Evolution''s Key Is Identifying Improvements'
 kind: paper
 url: https://arxiv.org/abs/2611.23068
@@ -10,7 +10,6 @@ source: Hugging Face Papers
 source_tool: huggingface-papers
 published_at: '2026-11-17T00:00:00+00:00'
 relevance: 7
-quote: This calls for a shift in how we develop and evaluate self-improving agents, from designing ever more candidate improvement systems to making true improvements detectable and accumulable.
 credit: Paper list and upvotes from Hugging Face Papers (huggingface.co/papers); each paper is on arXiv under its own licence, thank you to arXiv for use of its open access interoperability.
 fields:
   arxiv_id: '2611.23068'
@@ -28,11 +27,15 @@ fields:
   - Kan Ren
   upvotes: 37
   comments: 6
-review:
-  score: 10.0
-generated_by:
-  job: news-digest
-  run_id: 26
+provenance:
+  generated_by:
+    job: news-digest
+    run_id: 26
+  review:
+    score: 10.0
+  quotes:
+    summary:
+    - This calls for a shift in how we develop and evaluate self-improving agents, from designing ever more candidate improvement systems to making true improvements detectable and accumulable.
 tags:
 - research
 - agents

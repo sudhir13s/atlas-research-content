@@ -2,7 +2,7 @@
 id: research-direction/multimodal-models
 type: research-direction
 slug: multimodal-models
-schema_version: 3.0
+schema_version: 4.0
 title: Multimodal Models
 search_query: multimodal+vision+language+model
 order: 5

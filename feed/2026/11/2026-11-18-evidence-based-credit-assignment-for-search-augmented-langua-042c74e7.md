@@ -2,7 +2,7 @@
 id: feed-item/2026-11-18-evidence-based-credit-assignment-for-search-augmented-langua-042c74e7
 type: feed-item
 slug: 2026-11-18-evidence-based-credit-assignment-for-search-augmented-langua-042c74e7
-schema_version: 2.0
+schema_version: 3.0
 title: Evidence-Based Credit Assignment for Search-Augmented Language Models
 kind: paper
 url: https://arxiv.org/abs/2611.23824
@@ -10,7 +10,6 @@ source: arXiv
 source_tool: arxiv
 published_at: '2026-11-18T04:24:51+00:00'
 relevance: 7
-quote: We present Evidence-based Credit Assignment (ECA), which augments terminal outcome rewards with a training-only auxiliary signal measuring how retrieved documents improve the likelihood of a reference answer.
 credit: Metadata from the arXiv API; thank you to arXiv for use of its open access interoperability.
 fields:
   arxiv_id: '2611.23824'
@@ -29,11 +28,15 @@ fields:
   pdf_url: https://arxiv.org/pdf/2611.23824v1
   comment: 16 pages, 4 figures. Includes supplementary material
   updated: '2026-11-18T04:24:51Z'
-review:
-  score: 10.0
-generated_by:
-  job: news-digest
-  run_id: 4
+provenance:
+  generated_by:
+    job: news-digest
+    run_id: 4
+  review:
+    score: 10.0
+  quotes:
+    summary:
+    - We present Evidence-based Credit Assignment (ECA), which augments terminal outcome rewards with a training-only auxiliary signal measuring how retrieved documents improve the likelihood of a reference answer.
 tags:
 - research
 - models

@@ -2,7 +2,7 @@
 id: research-direction/diffusion-models
 type: research-direction
 slug: diffusion-models
-schema_version: 3.0
+schema_version: 4.0
 title: Diffusion Models
 search_query: '"diffusion+models"'
 order: 24
@@ -23,16 +23,18 @@ selection:
   leave_after_runs: 2
   runs_below: 0
   observed_at: '2026-11-23'
-quotes:
-- World-action models (WAMs) jointly generate future video and robot actions through iterative diffusion
-- We introduce \textbf{Flash-WAM}, a modality-aware step-distillation framework inspired by consistency distillation that selects the consistency function for each modality to match its noise regime
-- we introduce OmniDreams, a foundation generative world model mid- and post-trained from the Cosmos diffusion model to autoregressively generate action-conditioned videos in real time.
-- We address this issue with FlowWAM, a dual-stream diffusion framework that adopts optical flow as a unified, video-native action representation.
-review:
-  score: 7.5
-generated_by:
-  job: research-curation
-  run_id: 30
+provenance:
+  generated_by:
+    job: research-curation
+    run_id: 30
+  review:
+    score: 7.5
+  quotes:
+    why_it_matters:
+    - World-action models (WAMs) jointly generate future video and robot actions through iterative diffusion
+    - We introduce \textbf{Flash-WAM}, a modality-aware step-distillation framework inspired by consistency distillation that selects the consistency function for each modality to match its noise regime
+    - we introduce OmniDreams, a foundation generative world model mid- and post-trained from the Cosmos diffusion model to autoregressively generate action-conditioned videos in real time.
+    - We address this issue with FlowWAM, a dual-stream diffusion framework that adopts optical flow as a unified, video-native action representation.
 activity:
   papers_recent: 1064
   papers_previous: 1019

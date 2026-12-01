@@ -2,7 +2,7 @@
 id: feed-item/2026-11-18-hint-wam-hindsight-informed-training-for-world-action-models-9374f0f5
 type: feed-item
 slug: 2026-11-18-hint-wam-hindsight-informed-training-for-world-action-models-9374f0f5
-schema_version: 2.0
+schema_version: 3.0
 title: 'HINT-WAM: Hindsight-Informed Training for World Action Models'
 kind: paper
 url: https://arxiv.org/abs/2611.24789
@@ -10,7 +10,6 @@ source: Hugging Face Papers
 source_tool: huggingface-papers
 published_at: '2026-11-18T00:00:00+00:00'
 relevance: 8
-quote: We introduce HINT-WAM, the first on-policy self-distillation framework that supervises the action expert on its own sampling trajectories using hindsight, the future video of the demonstration, as privileged information available to the WAM itself.
 credit: Paper list and upvotes from Hugging Face Papers (huggingface.co/papers); each paper is on arXiv under its own licence, thank you to arXiv for use of its open access interoperability.
 fields:
   arxiv_id: '2611.24789'
@@ -20,11 +19,15 @@ fields:
   - Xinchao Wang
   upvotes: 22
   comments: 3
-review:
-  score: 10.0
-generated_by:
-  job: news-digest
-  run_id: 26
+provenance:
+  generated_by:
+    job: news-digest
+    run_id: 26
+  review:
+    score: 10.0
+  quotes:
+    summary:
+    - We introduce HINT-WAM, the first on-policy self-distillation framework that supervises the action expert on its own sampling trajectories using hindsight, the future video of the demonstration, as privileged information available to the WAM itself.
 tags:
 - research
 - models

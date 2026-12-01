@@ -2,7 +2,7 @@
 id: feed-item/2026-11-18-continual-tool-space-extension-learning-for-multimodal-agent-9c9590ca
 type: feed-item
 slug: 2026-11-18-continual-tool-space-extension-learning-for-multimodal-agent-9c9590ca
-schema_version: 2.0
+schema_version: 3.0
 title: Continual Tool-Space Extension Learning for Multimodal Agents
 kind: paper
 url: https://arxiv.org/abs/2611.23810
@@ -10,7 +10,6 @@ source: arXiv
 source_tool: arxiv
 published_at: '2026-11-18T04:14:02+00:00'
 relevance: 7
-quote: This work proposes COTEX, continual tool-space extension learning, that adds new tools at efficient adapter-level cost.
 credit: Metadata from the arXiv API; thank you to arXiv for use of its open access interoperability.
 fields:
   arxiv_id: '2611.23810'
@@ -28,11 +27,15 @@ fields:
   primary_category: cs.AI
   pdf_url: https://arxiv.org/pdf/2611.23810v1
   updated: '2026-11-18T04:14:02Z'
-review:
-  score: 10.0
-generated_by:
-  job: news-digest
-  run_id: 4
+provenance:
+  generated_by:
+    job: news-digest
+    run_id: 4
+  review:
+    score: 10.0
+  quotes:
+    summary:
+    - This work proposes COTEX, continual tool-space extension learning, that adds new tools at efficient adapter-level cost.
 tags:
 - research
 - agents

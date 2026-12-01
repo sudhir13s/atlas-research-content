@@ -2,7 +2,7 @@
 id: research-direction/benchmark-methodology
 type: research-direction
 slug: benchmark-methodology
-schema_version: 3.0
+schema_version: 4.0
 title: Benchmark Methodology
 search_query: LLM+benchmark+contamination
 order: 10

@@ -2,7 +2,7 @@
 id: feed-item/2026-11-18-beyond-cross-modal-reconstruction-participant-level-evaluati-4c04fd36
 type: feed-item
 slug: 2026-11-18-beyond-cross-modal-reconstruction-participant-level-evaluati-4c04fd36
-schema_version: 2.0
+schema_version: 3.0
 title: 'Beyond Cross-Modal Reconstruction: Participant-Level Evaluation of sEMG-Kinematic Coupling in Post-Stroke Gait'
 kind: paper
 url: https://arxiv.org/abs/2611.23856
@@ -10,7 +10,6 @@ source: arXiv
 source_tool: arxiv
 published_at: '2026-11-18T05:02:17+00:00'
 relevance: 5
-quote: We tested whether frozen bidirectional models captured subject-specific neuromuscular coupling between electromyographic activity and gait kinematics in 82 held-out able-bodied and 43 post-stroke participants.
 credit: Metadata from the arXiv API; thank you to arXiv for use of its open access interoperability.
 fields:
   arxiv_id: '2611.23856'
@@ -25,11 +24,15 @@ fields:
   primary_category: cs.LG
   pdf_url: https://arxiv.org/pdf/2611.23856v1
   updated: '2026-11-18T05:02:17Z'
-review:
-  score: 10.0
-generated_by:
-  job: news-digest
-  run_id: 4
+provenance:
+  generated_by:
+    job: news-digest
+    run_id: 4
+  review:
+    score: 10.0
+  quotes:
+    summary:
+    - We tested whether frozen bidirectional models captured subject-specific neuromuscular coupling between electromyographic activity and gait kinematics in 82 held-out able-bodied and 43 post-stroke participants.
 tags:
 - research
 - evaluation

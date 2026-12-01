@@ -2,7 +2,7 @@
 id: feed-item/2026-11-18-tabbiomed-a-large-scale-benchmark-for-biomedical-tabular-lea-1d479604
 type: feed-item
 slug: 2026-11-18-tabbiomed-a-large-scale-benchmark-for-biomedical-tabular-lea-1d479604
-schema_version: 2.0
+schema_version: 3.0
 title: 'TabBioMed: A Large-Scale Benchmark for Biomedical Tabular Learning'
 kind: paper
 url: https://arxiv.org/abs/2611.23779
@@ -10,7 +10,6 @@ source: arXiv
 source_tool: arxiv
 published_at: '2026-11-18T03:35:35+00:00'
 relevance: 7
-quote: We introduce TabBioMed, a large-scale benchmark of 94 curated public biomedical tabular datasets spanning electronic health records, drug discovery, genomics, transcriptomics, proteomics, metabolomics, single-cell omics, and systems biology.
 credit: Metadata from the arXiv API; thank you to arXiv for use of its open access interoperability.
 fields:
   arxiv_id: '2611.23779'
@@ -33,11 +32,15 @@ fields:
   pdf_url: https://arxiv.org/pdf/2611.23779v1
   comment: 87 pages, 43 figures, including appendices and the NeurIPS paper checklist
   updated: '2026-11-18T03:35:35Z'
-review:
-  score: 10.0
-generated_by:
-  job: news-digest
-  run_id: 4
+provenance:
+  generated_by:
+    job: news-digest
+    run_id: 4
+  review:
+    score: 10.0
+  quotes:
+    summary:
+    - We introduce TabBioMed, a large-scale benchmark of 94 curated public biomedical tabular datasets spanning electronic health records, drug discovery, genomics, transcriptomics, proteomics, metabolomics, single-cell omics, and systems biology.
 tags:
 - research
 - evaluation

@@ -2,7 +2,7 @@
 id: feed-item/2026-11-18-a-fast-programmable-gpu-to-cpu-invocation-layer-for-gpu-init-02f9f43c
 type: feed-item
 slug: 2026-11-18-a-fast-programmable-gpu-to-cpu-invocation-layer-for-gpu-init-02f9f43c
-schema_version: 2.0
+schema_version: 3.0
 title: A Fast, Programmable GPU-to-CPU Invocation Layer for GPU-Initiated Communication
 kind: paper
 url: https://arxiv.org/abs/2611.23848
@@ -10,7 +10,6 @@ source: arXiv
 source_tool: arxiv
 published_at: '2026-11-18T04:52:50+00:00'
 relevance: 8
-quote: We present KIWI, a programmable reverse-offload framework that achieves sub-microsecond one-way device-to-host latency and hundreds of millions of operations per second.
 credit: Metadata from the arXiv API; thank you to arXiv for use of its open access interoperability.
 fields:
   arxiv_id: '2611.23848'
@@ -29,11 +28,15 @@ fields:
   pdf_url: https://arxiv.org/pdf/2611.23848v1
   comment: 11 pages, 9 figures, 3 tables
   updated: '2026-11-18T04:52:50Z'
-review:
-  score: 10.0
-generated_by:
-  job: news-digest
-  run_id: 4
+provenance:
+  generated_by:
+    job: news-digest
+    run_id: 4
+  review:
+    score: 10.0
+  quotes:
+    summary:
+    - We present KIWI, a programmable reverse-offload framework that achieves sub-microsecond one-way device-to-host latency and hundreds of millions of operations per second.
 tags:
 - hardware
 - frameworks

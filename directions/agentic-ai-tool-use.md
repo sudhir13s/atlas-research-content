@@ -2,7 +2,7 @@
 id: research-direction/agentic-ai-tool-use
 type: research-direction
 slug: agentic-ai-tool-use
-schema_version: 3.0
+schema_version: 4.0
 title: Agentic AI & Tool Use
 search_query: agent+"tool+use"
 order: 6

@@ -5,6 +5,21 @@ All notable changes to `atlas-research-content`. Grouped by schema version / rel
 
 ## [Unreleased]
 
+### Schema 4.0, feed-item 3.0: one `provenance` block for model-written text (breaking)
+
+Every record was converted by a one-off script that only moved values: no text changed and
+`updated` was left alone.
+
+- **Added** `provenance` to `schema/_shared.schema.json`, the same definition in every atlas
+  content repository: `quotes` (each written text field mapped to a list of source spans), and
+  `generated_by` (`job`, `run_id`) with `review` (`score`), stated together on text a job wrote.
+  The separate `review` and `generated_by` definitions are removed.
+- **Changed** `research-direction` (4.0): `quotes`, `review` and `generated_by` moved into
+  `provenance`, the spans under `quotes.why_it_matters` (11 records).
+- **Changed** `feed-item` (3.0): `quote`, `review` and `generated_by` moved into `provenance`,
+  the quote under `quotes.summary` (33 records). An item code copied states neither `relevance`
+  nor `provenance`, and no longer names its run (the commit does).
+
 ### Schema 3.0, feed-item 2.0 (strict schemas, checked versions; breaking)
 
 Every record was converted by the consumer's `atlas migrate research-restructure`. A step only
