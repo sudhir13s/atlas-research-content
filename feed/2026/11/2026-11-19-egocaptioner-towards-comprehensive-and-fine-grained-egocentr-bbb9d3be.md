@@ -2,7 +2,7 @@
 id: feed-item/2026-11-19-egocaptioner-towards-comprehensive-and-fine-grained-egocentr-bbb9d3be
 type: feed-item
 slug: 2026-11-19-egocaptioner-towards-comprehensive-and-fine-grained-egocentr-bbb9d3be
-schema_version: 2.0
+schema_version: 3.0
 title: 'EgoCaptioner: Towards Comprehensive and Fine-Grained Egocentric Video Captioning'
 kind: paper
 url: https://arxiv.org/abs/2611.26380
@@ -10,7 +10,6 @@ source: Hugging Face Papers
 source_tool: huggingface-papers
 published_at: '2026-11-19T00:00:00+00:00'
 relevance: 7
-quote: Across five egocentric benchmarks, EgoCaptioner achieves leading performance among evaluated open-source models in caption quality, caption-conditioned question answering, and temporal alignment.
 credit: Paper list and upvotes from Hugging Face Papers (huggingface.co/papers); each paper is on arXiv under its own licence, thank you to arXiv for use of its open access interoperability.
 fields:
   arxiv_id: '2611.26380'
@@ -34,11 +33,15 @@ fields:
   - Chengwei Qin
   upvotes: 24
   comments: 1
-review:
-  score: 10.0
-generated_by:
-  job: news-digest
-  run_id: 26
+provenance:
+  generated_by:
+    job: news-digest
+    run_id: 26
+  review:
+    score: 10.0
+  quotes:
+    summary:
+    - Across five egocentric benchmarks, EgoCaptioner achieves leading performance among evaluated open-source models in caption quality, caption-conditioned question answering, and temporal alignment.
 tags:
 - models
 - research

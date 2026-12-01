@@ -2,7 +2,7 @@
 id: feed-item/2026-11-19-mind2act-world-a-diagnostic-benchmark-for-embodied-mind-phys-b4748dcf
 type: feed-item
 slug: 2026-11-19-mind2act-world-a-diagnostic-benchmark-for-embodied-mind-phys-b4748dcf
-schema_version: 2.0
+schema_version: 3.0
 title: 'Mind2Act World: A Diagnostic Benchmark for Embodied Mind, Physical Action, and Mind-Action Composition in Robotic Manipulation'
 kind: paper
 url: https://arxiv.org/abs/2611.26444
@@ -10,7 +10,6 @@ source: Hugging Face Papers
 source_tool: huggingface-papers
 published_at: '2026-11-19T00:00:00+00:00'
 relevance: 7
-quote: We introduce Mind2Act World, a diagnostic benchmark of 30 simulated manipulation tasks from five real-world application domains.
 credit: Paper list and upvotes from Hugging Face Papers (huggingface.co/papers); each paper is on arXiv under its own licence, thank you to arXiv for use of its open access interoperability.
 fields:
   arxiv_id: '2611.26444'
@@ -60,11 +59,15 @@ fields:
   - Zhi Wang
   upvotes: 46
   comments: 2
-review:
-  score: 7.5
-generated_by:
-  job: news-digest
-  run_id: 26
+provenance:
+  generated_by:
+    job: news-digest
+    run_id: 26
+  review:
+    score: 7.5
+  quotes:
+    summary:
+    - We introduce Mind2Act World, a diagnostic benchmark of 30 simulated manipulation tasks from five real-world application domains.
 tags:
 - evaluation
 - agents

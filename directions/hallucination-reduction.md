@@ -2,7 +2,7 @@
 id: research-direction/hallucination-reduction
 type: research-direction
 slug: hallucination-reduction
-schema_version: 3.0
+schema_version: 4.0
 title: Hallucination Reduction
 search_query: hallucination+"language+model"
 order: 11

@@ -2,7 +2,7 @@
 id: research-direction/safety-red-teaming
 type: research-direction
 slug: safety-red-teaming
-schema_version: 3.0
+schema_version: 4.0
 title: Safety & Red Teaming
 search_query: '"red+teaming"'
 order: 13

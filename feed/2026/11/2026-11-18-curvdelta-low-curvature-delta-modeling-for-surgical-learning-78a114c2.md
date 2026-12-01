@@ -2,7 +2,7 @@
 id: feed-item/2026-11-18-curvdelta-low-curvature-delta-modeling-for-surgical-learning-78a114c2
 type: feed-item
 slug: 2026-11-18-curvdelta-low-curvature-delta-modeling-for-surgical-learning-78a114c2
-schema_version: 2.0
+schema_version: 3.0
 title: 'CurvDelta: Low-Curvature Delta Modeling For Surgical Learning and Unlearning'
 kind: paper
 url: https://arxiv.org/abs/2611.24654
@@ -10,7 +10,6 @@ source: Hugging Face Papers
 source_tool: huggingface-papers
 published_at: '2026-11-18T00:00:00+00:00'
 relevance: 7
-quote: For mathematical reasoning and code generation, our approaches achieve competitive downstream performance while better preserving general capabilities, offering a favorable acquisition--retention trade-off relative to the baselines.
 credit: Paper list and upvotes from Hugging Face Papers (huggingface.co/papers); each paper is on arXiv under its own licence, thank you to arXiv for use of its open access interoperability.
 fields:
   arxiv_id: '2611.24654'
@@ -23,11 +22,15 @@ fields:
   - Pinyan Lu
   upvotes: 25
   comments: 2
-review:
-  score: 10.0
-generated_by:
-  job: news-digest
-  run_id: 26
+provenance:
+  generated_by:
+    job: news-digest
+    run_id: 26
+  review:
+    score: 10.0
+  quotes:
+    summary:
+    - For mathematical reasoning and code generation, our approaches achieve competitive downstream performance while better preserving general capabilities, offering a favorable acquisition--retention trade-off relative to the baselines.
 tags:
 - models
 - research

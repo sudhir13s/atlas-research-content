@@ -2,7 +2,7 @@
 id: feed-item/2026-11-18-a-system-1-decision-model-for-medical-multiple-choice-questi-cef683fb
 type: feed-item
 slug: 2026-11-18-a-system-1-decision-model-for-medical-multiple-choice-questi-cef683fb
-schema_version: 2.0
+schema_version: 3.0
 title: A System 1 Decision Model for Medical Multiple-Choice Questions Built on Frozen Language Models
 kind: paper
 url: https://arxiv.org/abs/2611.23832
@@ -10,7 +10,6 @@ source: arXiv
 source_tool: arxiv
 published_at: '2026-11-18T04:38:49+00:00'
 relevance: 6
-quote: We rebuilt the recipe from scratch for MedMCQA and trained only two projection heads and one temperature on top of frozen Qwen3.5-0.8B, Granite-4.2-3B and Qwen3-8B, using a contrastive loss with in-batch and hard negatives and a mask for repeated answers.
 credit: Metadata from the arXiv API; thank you to arXiv for use of its open access interoperability.
 fields:
   arxiv_id: '2611.23832'
@@ -24,11 +23,15 @@ fields:
   pdf_url: https://arxiv.org/pdf/2611.23832v1
   comment: 12 pages with 7 tabular explanations
   updated: '2026-11-18T04:38:49Z'
-review:
-  score: 10.0
-generated_by:
-  job: news-digest
-  run_id: 4
+provenance:
+  generated_by:
+    job: news-digest
+    run_id: 4
+  review:
+    score: 10.0
+  quotes:
+    summary:
+    - We rebuilt the recipe from scratch for MedMCQA and trained only two projection heads and one temperature on top of frozen Qwen3.5-0.8B, Granite-4.2-3B and Qwen3-8B, using a contrastive loss with in-batch and hard negatives and a mask for repeated answers.
 tags:
 - models
 - research

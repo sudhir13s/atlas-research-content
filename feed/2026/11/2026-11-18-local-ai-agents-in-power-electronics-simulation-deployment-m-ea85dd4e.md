@@ -2,7 +2,7 @@
 id: feed-item/2026-11-18-local-ai-agents-in-power-electronics-simulation-deployment-m-ea85dd4e
 type: feed-item
 slug: 2026-11-18-local-ai-agents-in-power-electronics-simulation-deployment-m-ea85dd4e
-schema_version: 2.0
+schema_version: 3.0
 title: 'Local AI Agents in Power Electronics Simulation: Deployment, Measurements and Costs'
 kind: paper
 url: https://arxiv.org/abs/2611.24880
@@ -10,7 +10,6 @@ source: arXiv
 source_tool: arxiv
 published_at: '2026-11-18T18:27:40+00:00'
 relevance: 7
-quote: To address this gap, a systematic evaluation framework is presented in this paper.
 credit: Metadata from the arXiv API; thank you to arXiv for use of its open access interoperability.
 fields:
   arxiv_id: '2611.24880'
@@ -26,11 +25,15 @@ fields:
   pdf_url: https://arxiv.org/pdf/2611.24880v1
   comment: 27 pages, 23 figures, 12 tables
   updated: '2026-11-18T18:27:40Z'
-review:
-  score: 10.0
-generated_by:
-  job: news-digest
-  run_id: 5
+provenance:
+  generated_by:
+    job: news-digest
+    run_id: 5
+  review:
+    score: 10.0
+  quotes:
+    summary:
+    - To address this gap, a systematic evaluation framework is presented in this paper.
 tags:
 - agents
 - evaluation

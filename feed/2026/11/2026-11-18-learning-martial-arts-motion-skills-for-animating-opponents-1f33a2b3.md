@@ -2,7 +2,7 @@
 id: feed-item/2026-11-18-learning-martial-arts-motion-skills-for-animating-opponents-1f33a2b3
 type: feed-item
 slug: 2026-11-18-learning-martial-arts-motion-skills-for-animating-opponents-1f33a2b3
-schema_version: 2.0
+schema_version: 3.0
 title: Learning Martial Arts Motion Skills for Animating Opponents in VR Sparring Games
 kind: paper
 url: https://arxiv.org/abs/2611.23825
@@ -10,7 +10,6 @@ source: arXiv
 source_tool: arxiv
 published_at: '2026-11-18T04:26:30+00:00'
 relevance: 6
-quote: This paper presents a martial arts motion skills learning framework for character animation in virtual sparring games.
 credit: Metadata from the arXiv API; thank you to arXiv for use of its open access interoperability.
 fields:
   arxiv_id: '2611.23825'
@@ -28,11 +27,15 @@ fields:
   primary_category: cs.HC
   pdf_url: https://arxiv.org/pdf/2611.23825v1
   updated: '2026-11-18T04:26:30Z'
-review:
-  score: 10.0
-generated_by:
-  job: news-digest
-  run_id: 4
+provenance:
+  generated_by:
+    job: news-digest
+    run_id: 4
+  review:
+    score: 10.0
+  quotes:
+    summary:
+    - This paper presents a martial arts motion skills learning framework for character animation in virtual sparring games.
 tags:
 - research
 - agents

@@ -2,7 +2,7 @@
 id: feed-item/2026-11-18-jeveration-system-one-models-now-generate-8c5914db
 type: feed-item
 slug: 2026-11-18-jeveration-system-one-models-now-generate-8c5914db
-schema_version: 2.0
+schema_version: 3.0
 title: 'Jeveration: System One Models Now Generate'
 kind: paper
 url: https://arxiv.org/abs/2611.24738
@@ -10,7 +10,6 @@ source: Hugging Face Papers
 source_tool: huggingface-papers
 published_at: '2026-11-18T00:00:00+00:00'
 relevance: 8
-quote: In this paper, we introduce Jeveration, showing that the same decision paradigm can also generate high-quality images in a single forward pass.
 credit: Paper list and upvotes from Hugging Face Papers (huggingface.co/papers); each paper is on arXiv under its own licence, thank you to arXiv for use of its open access interoperability.
 fields:
   arxiv_id: '2611.24738'
@@ -21,11 +20,15 @@ fields:
   - Xinchao Wang
   upvotes: 137
   comments: 4
-review:
-  score: 10.0
-generated_by:
-  job: news-digest
-  run_id: 26
+provenance:
+  generated_by:
+    job: news-digest
+    run_id: 26
+  review:
+    score: 10.0
+  quotes:
+    summary:
+    - In this paper, we introduce Jeveration, showing that the same decision paradigm can also generate high-quality images in a single forward pass.
 tags:
 - models
 - research

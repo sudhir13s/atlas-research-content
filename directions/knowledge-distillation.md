@@ -2,7 +2,7 @@
 id: research-direction/knowledge-distillation
 type: research-direction
 slug: knowledge-distillation
-schema_version: 3.0
+schema_version: 4.0
 title: Knowledge Distillation
 search_query: '"knowledge+distillation"'
 order: 9

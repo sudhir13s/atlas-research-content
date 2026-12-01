@@ -2,7 +2,7 @@
 id: feed-item/2026-11-18-narrowspec-draft-hidden-width-need-not-match-the-target-in-s-a62b6f14
 type: feed-item
 slug: 2026-11-18-narrowspec-draft-hidden-width-need-not-match-the-target-in-s-a62b6f14
-schema_version: 2.0
+schema_version: 3.0
 title: 'NarrowSpec: Draft Hidden Width Need Not Match the Target in Speculative Decoding'
 kind: paper
 url: https://arxiv.org/abs/2611.23835
@@ -10,7 +10,6 @@ source: arXiv
 source_tool: arxiv
 published_at: '2026-11-18T04:40:10+00:00'
 relevance: 8
-quote: We show that the draft's whole residual stream can run at half or a quarter of that width while largely preserving acceptance.
 credit: Metadata from the arXiv API; thank you to arXiv for use of its open access interoperability.
 fields:
   arxiv_id: '2611.23835'
@@ -28,11 +27,15 @@ fields:
   pdf_url: https://arxiv.org/pdf/2611.23835v1
   comment: 29 pages, 6 figures, 33 tables
   updated: '2026-11-18T04:40:10Z'
-review:
-  score: 10.0
-generated_by:
-  job: news-digest
-  run_id: 4
+provenance:
+  generated_by:
+    job: news-digest
+    run_id: 4
+  review:
+    score: 10.0
+  quotes:
+    summary:
+    - We show that the draft's whole residual stream can run at half or a quarter of that width while largely preserving acceptance.
 tags:
 - research
 - models

@@ -2,7 +2,7 @@
 id: research-direction/federated-learning
 type: research-direction
 slug: federated-learning
-schema_version: 3.0
+schema_version: 4.0
 title: Federated Learning
 search_query: '"federated+learning"'
 order: 19
@@ -23,13 +23,15 @@ selection:
   leave_after_runs: 2
   runs_below: 0
   observed_at: '2026-11-23'
-quotes:
-- While cross-user collaboration can overcome this data bottleneck, current trajectory-sharing approaches compromise user privacy and impose a uniform global library that fails to accommodate client heterogeneity.
-review:
-  score: 10.0
-generated_by:
-  job: research-curation
-  run_id: 28
+provenance:
+  generated_by:
+    job: research-curation
+    run_id: 28
+  review:
+    score: 10.0
+  quotes:
+    why_it_matters:
+    - While cross-user collaboration can overcome this data bottleneck, current trajectory-sharing approaches compromise user privacy and impose a uniform global library that fails to accommodate client heterogeneity.
 activity:
   papers_recent: 374
   papers_previous: 306

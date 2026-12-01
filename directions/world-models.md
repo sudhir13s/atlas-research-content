@@ -2,7 +2,7 @@
 id: research-direction/world-models
 type: research-direction
 slug: world-models
-schema_version: 3.0
+schema_version: 4.0
 title: World Models
 search_query: '"world+models"'
 order: 18
@@ -23,13 +23,15 @@ selection:
   leave_after_runs: 2
   runs_below: 0
   observed_at: '2026-11-23'
-quotes:
-- World models aim to simulate how complex environments evolve under actions and events
-review:
-  score: 10.0
-generated_by:
-  job: research-curation
-  run_id: 28
+provenance:
+  generated_by:
+    job: research-curation
+    run_id: 28
+  review:
+    score: 10.0
+  quotes:
+    why_it_matters:
+    - World models aim to simulate how complex environments evolve under actions and events
 activity:
   papers_recent: 906
   papers_previous: 618

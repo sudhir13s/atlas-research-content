@@ -2,7 +2,7 @@
 id: feed-item/2026-11-16-alive-making-streaming-video-models-interactive-3469db9e
 type: feed-item
 slug: 2026-11-16-alive-making-streaming-video-models-interactive-3469db9e
-schema_version: 2.0
+schema_version: 3.0
 title: 'ALIVE: Making Streaming Video Models Interactive'
 kind: paper
 url: https://arxiv.org/abs/2611.21366
@@ -10,7 +10,6 @@ source: Hugging Face Papers
 source_tool: huggingface-papers
 published_at: '2026-11-16T00:00:00+00:00'
 relevance: 7
-quote: ALIVE achieves the highest overall scores among the compared models on four public benchmarks and FSI-Bench, demonstrating strong streaming understanding and interactive capabilities.
 credit: Paper list and upvotes from Hugging Face Papers (huggingface.co/papers); each paper is on arXiv under its own licence, thank you to arXiv for use of its open access interoperability.
 fields:
   arxiv_id: '2611.21366'
@@ -33,11 +32,15 @@ fields:
   - Miao Liu
   upvotes: 40
   comments: 4
-review:
-  score: 7.5
-generated_by:
-  job: news-digest
-  run_id: 26
+provenance:
+  generated_by:
+    job: news-digest
+    run_id: 26
+  review:
+    score: 7.5
+  quotes:
+    summary:
+    - ALIVE achieves the highest overall scores among the compared models on four public benchmarks and FSI-Bench, demonstrating strong streaming understanding and interactive capabilities.
 tags:
 - models
 - research

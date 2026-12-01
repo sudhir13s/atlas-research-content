@@ -2,7 +2,7 @@
 id: feed-item/2026-11-19-zerovln-learning-to-navigate-without-supervised-fine-tuning-a81baa5d
 type: feed-item
 slug: 2026-11-19-zerovln-learning-to-navigate-without-supervised-fine-tuning-a81baa5d
-schema_version: 2.0
+schema_version: 3.0
 title: 'ZeroVLN: Learning to Navigate without Supervised Fine-Tuning of the VLM Brain'
 kind: paper
 url: https://arxiv.org/abs/2611.26414
@@ -10,7 +10,6 @@ source: Hugging Face Papers
 source_tool: huggingface-papers
 published_at: '2026-11-19T00:00:00+00:00'
 relevance: 7
-quote: Trained on the same navigation episodes, ZeroVLN substantially outperforms representative SFT-based hierarchical VLN methods on standard VLN-CE (continuous environments) benchmarks, while inducing only minor changes to the brain's weights and largely preserving its general capabilities.
 credit: Paper list and upvotes from Hugging Face Papers (huggingface.co/papers); each paper is on arXiv under its own licence, thank you to arXiv for use of its open access interoperability.
 fields:
   arxiv_id: '2611.26414'
@@ -28,11 +27,15 @@ fields:
   - Deqing Wang
   upvotes: 21
   comments: 1
-review:
-  score: 10.0
-generated_by:
-  job: news-digest
-  run_id: 26
+provenance:
+  generated_by:
+    job: news-digest
+    run_id: 26
+  review:
+    score: 10.0
+  quotes:
+    summary:
+    - Trained on the same navigation episodes, ZeroVLN substantially outperforms representative SFT-based hierarchical VLN methods on standard VLN-CE (continuous environments) benchmarks, while inducing only minor changes to the brain's weights and largely preserving its general capabilities.
 tags:
 - models
 - research

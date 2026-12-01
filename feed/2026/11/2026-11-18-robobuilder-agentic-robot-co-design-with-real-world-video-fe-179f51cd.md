@@ -2,7 +2,7 @@
 id: feed-item/2026-11-18-robobuilder-agentic-robot-co-design-with-real-world-video-fe-179f51cd
 type: feed-item
 slug: 2026-11-18-robobuilder-agentic-robot-co-design-with-real-world-video-fe-179f51cd
-schema_version: 2.0
+schema_version: 3.0
 title: 'RoboBuilder: Agentic Robot Co-Design with Real-world Video Feedback in the Loop'
 kind: paper
 url: https://arxiv.org/abs/2611.23855
@@ -10,7 +10,6 @@ source: arXiv
 source_tool: arxiv
 published_at: '2026-11-18T05:02:07+00:00'
 relevance: 8
-quote: We introduce RoboBuilder, a benchmark in which coding agents co-design a robot's hardware and program from standard parts, motors and a custom 3D-printed part, and every design that passes in simulation is built and tested on a physical course.
 credit: Metadata from the arXiv API; thank you to arXiv for use of its open access interoperability.
 fields:
   arxiv_id: '2611.23855'
@@ -27,11 +26,15 @@ fields:
   primary_category: cs.AI
   pdf_url: https://arxiv.org/pdf/2611.23855v1
   updated: '2026-11-18T05:02:07Z'
-review:
-  score: 10.0
-generated_by:
-  job: news-digest
-  run_id: 4
+provenance:
+  generated_by:
+    job: news-digest
+    run_id: 4
+  review:
+    score: 10.0
+  quotes:
+    summary:
+    - We introduce RoboBuilder, a benchmark in which coding agents co-design a robot's hardware and program from standard parts, motors and a custom 3D-printed part, and every design that passes in simulation is built and tested on a physical course.
 tags:
 - research
 - agents

@@ -2,7 +2,7 @@
 id: research-direction/coding-agents
 type: research-direction
 slug: coding-agents
-schema_version: 3.0
+schema_version: 4.0
 title: Coding Agents
 search_query: '"coding+agents"'
 order: 17
@@ -23,13 +23,15 @@ selection:
   leave_after_runs: 2
   runs_below: 0
   observed_at: '2026-11-23'
-quotes:
-- Coding agents are rapidly becoming a major application of agentic LLMs, but serving them efficiently remains challenging.
-review:
-  score: 10.0
-generated_by:
-  job: research-curation
-  run_id: 28
+provenance:
+  generated_by:
+    job: research-curation
+    run_id: 28
+  review:
+    score: 10.0
+  quotes:
+    why_it_matters:
+    - Coding agents are rapidly becoming a major application of agentic LLMs, but serving them efficiently remains challenging.
 activity:
   papers_recent: 737
   papers_previous: 433

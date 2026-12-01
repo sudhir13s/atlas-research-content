@@ -37,13 +37,17 @@ see `schema/<type>.schema.json`.
 - `sources[]`: `{ url, title, trust }` — `trust` in `[0,1]`. A paper's source is its own link.
 - `schema_version`: the version of the type's schema. Every schema fixes the value and a record
   with any other is refused; a breaking change raises it and converts every record.
-  - `paper`, `research-topic`, `research-direction`, `research-resource`: `3.0`.
-  - `feed-item`: `2.0`. The type is shared with `atlas-news-content` and carries its own version.
+  - `paper`, `research-topic`, `research-resource`: `3.0`; `research-direction`: `4.0`.
+  - `feed-item`: `3.0`. The type is shared with `atlas-news-content` and carries its own version.
 - **No unknown fields** on any type, at the top level or inside a block of fixed shape.
 - **A value that is not known is absent.** No empty text, zero or placeholder stands in for it.
-- `review` and `generated_by` are defined once, in `schema/_shared.schema.json`, for every type
-  that carries them. `review` holds the Critic's `score`; `generated_by` names the job and run
-  that wrote the record.
+- **Model-written text carries one `provenance` block**, defined once in
+  `schema/_shared.schema.json` and identical in every atlas content repository:
+  - `quotes`: each written text field (a body section's heading in snake_case, such as
+    `why_it_matters` or `summary`) mapped to the source spans it rests on;
+  - `review` (the Critic's `score`) and `generated_by` (the job and run), together, on text a
+    job wrote.
+  - A record whose text a person wrote, or that code copied, has no block.
 
 ## Body sections
 
@@ -94,11 +98,10 @@ see `schema/<type>.schema.json`.
     - Leave bar: `leave_below_ratio * min_recent_papers`.
   - The text of a direction the job adds is written by a model from the abstracts of the
     keyword's most cited recent arXiv papers and reviewed before it is stored. Such a record
-    lists those papers in `sources` and carries `quotes`, `review` and `generated_by`, all three
-    or none. A hand-written record has none of them.
-    - `quotes` is a list of abstract spans: one per sentence of the text, in sentence order,
-      each sentence checked against its own span. A record kept from before every sentence
-      carried its own span holds one span for the whole text.
+    lists those papers in `sources` and carries `provenance`. A hand-written record has none.
+    - `provenance.quotes.why_it_matters` is a list of abstract spans: one per sentence of the
+      text, in sentence order, each sentence checked against its own span. A record kept from
+      before every sentence carried its own span holds one span for the whole text.
   - `search_query` is words joined with `+`; a phrase goes inside double quotes
     (`"mixture+of+experts"`, `agent+"tool+use"`). A paper must contain every word and phrase. The
     same query opens the arXiv search and is counted through the arXiv API, so it holds no field
@@ -133,9 +136,10 @@ see `schema/<type>.schema.json`.
     - `huggingface-papers`: `arxiv_id`, `authors`, `upvotes`, `comments`.
   - `authors` in `fields` is a list, one entry per author. A `paper` record's `authors` is one
     line of text; the two are not the same shape.
-  - A paper copied by code has no `relevance` (no one scored it), no `quote`, no `review` and no
+  - A paper copied by code has no `relevance` (no one scored it), no `provenance` and no
     `Why It Matters`; `tags` is empty and the `Summary` is the abstract as the source gives it.
-  - A paper a model wrote carries `relevance`, `quote`, `review` and both sections.
+  - A paper a model wrote carries `relevance`, `provenance` (its quote keyed `summary`) and both
+    sections.
 
 ## Sourcing
 

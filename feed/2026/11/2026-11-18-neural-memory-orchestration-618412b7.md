@@ -2,7 +2,7 @@
 id: feed-item/2026-11-18-neural-memory-orchestration-618412b7
 type: feed-item
 slug: 2026-11-18-neural-memory-orchestration-618412b7
-schema_version: 2.0
+schema_version: 3.0
 title: Neural Memory Orchestration
 kind: paper
 url: https://arxiv.org/abs/2611.23857
@@ -10,7 +10,6 @@ source: arXiv
 source_tool: arxiv
 published_at: '2026-11-18T05:02:56+00:00'
 relevance: 8
-quote: We present Overseer, an end-to-end learned page-prefetching system.
 credit: Metadata from the arXiv API; thank you to arXiv for use of its open access interoperability.
 fields:
   arxiv_id: '2611.23857'
@@ -26,11 +25,15 @@ fields:
   pdf_url: https://arxiv.org/pdf/2611.23857v1
   comment: 10 pages, 9 figures
   updated: '2026-11-18T05:02:56Z'
-review:
-  score: 10.0
-generated_by:
-  job: news-digest
-  run_id: 4
+provenance:
+  generated_by:
+    job: news-digest
+    run_id: 4
+  review:
+    score: 10.0
+  quotes:
+    summary:
+    - We present Overseer, an end-to-end learned page-prefetching system.
 tags:
 - research
 - hardware

@@ -2,7 +2,7 @@
 id: research-direction/rlhf-alignment
 type: research-direction
 slug: rlhf-alignment
-schema_version: 3.0
+schema_version: 4.0
 title: RLHF + Alignment
 search_query: '"preference+optimization"+"language+model"'
 order: 7

@@ -9,7 +9,7 @@
   ],
   "properties": {
     "type": { "const": "feed-item" },
-    "schema_version": { "const": 2.0 },
+    "schema_version": { "const": 3.0 },
     "kind": { "const": "paper", "description": "this repository holds papers only; news and newsletter issues live in atlas-news-content" },
     "source_tool": { "enum": ["arxiv", "huggingface-papers"] }
   },

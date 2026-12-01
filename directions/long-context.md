@@ -2,7 +2,7 @@
 id: research-direction/long-context
 type: research-direction
 slug: long-context
-schema_version: 3.0
+schema_version: 4.0
 title: Long Context
 search_query: long+context+window+language+model
 order: 14

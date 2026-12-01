@@ -2,7 +2,7 @@
 id: research-direction/small-language-models
 type: research-direction
 slug: small-language-models
-schema_version: 3.0
+schema_version: 4.0
 title: Small Language Models
 search_query: '"small+language+model"'
 order: 4

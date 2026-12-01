@@ -2,7 +2,7 @@
 id: feed-item/2026-11-18-sightline-long-window-speculative-decoding-for-fast-svg-gene-0021da7e
 type: feed-item
 slug: 2026-11-18-sightline-long-window-speculative-decoding-for-fast-svg-gene-0021da7e
-schema_version: 2.0
+schema_version: 3.0
 title: 'Sightline: Long-Window Speculative Decoding for Fast SVG Generation'
 kind: paper
 url: https://arxiv.org/abs/2611.23807
@@ -10,7 +10,6 @@ source: arXiv
 source_tool: arxiv
 published_at: '2026-11-18T04:12:31+00:00'
 relevance: 7
-quote: We propose Sightline, which pairs a window as long as the drafter's horizon with a draft tree wide enough to fill it.
 credit: Metadata from the arXiv API; thank you to arXiv for use of its open access interoperability.
 fields:
   arxiv_id: '2611.23807'
@@ -34,11 +33,15 @@ fields:
   pdf_url: https://arxiv.org/pdf/2611.23807v1
   comment: '45 pages, 23 figures, 34 tables. Code: https://github.com/LiZaiyuan0619/Sightline'
   updated: '2026-11-18T04:12:31Z'
-review:
-  score: 10.0
-generated_by:
-  job: news-digest
-  run_id: 4
+provenance:
+  generated_by:
+    job: news-digest
+    run_id: 4
+  review:
+    score: 10.0
+  quotes:
+    summary:
+    - We propose Sightline, which pairs a window as long as the drafter's horizon with a draft tree wide enough to fill it.
 tags:
 - research
 - models
